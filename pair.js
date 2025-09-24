@@ -68,7 +68,7 @@ router.get('/', async (req, res) => {
                             `▸ Report bugs on GitHub\n\n` +
                             `_Powered by SG-X-MAFIA-MD\n\n` +
                             `🔗 *Useful Links:*\n` +
-                            `▸ https://github.com/sgplayerx/SG-X-MAFIA-MD\n` +
+                            `▸ https://github.com/shahzebyc3/SG-X-MAFIA-MD\n` +
                             `▸ https://whatsapp.com/channel/0029VbBbo0O9MF97nc31OQ0g`,
                         contextInfo: {
                             mentionedJid: [sock.user.id],
